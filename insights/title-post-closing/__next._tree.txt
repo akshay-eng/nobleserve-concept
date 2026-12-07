@@ -1,12 +1,13 @@
 :HL["/nobleserve-concept/_next/static/chunks/29l2whpiz47we.css","style"]
 :HL["/nobleserve-concept/_next/static/chunks/025ufksvux0ij.css","style"]
-:HL["/nobleserve-concept/_next/static/chunks/2dvtsh_tqxgby.css","style"]
-:HL["/nobleserve-concept/_next/static/chunks/0gpck3p30ezkn.css","style"]
+:HL["/nobleserve-concept/_next/static/chunks/3ni4wd1434ev3.css","style"]
+:HL["/nobleserve-concept/_next/static/chunks/1hsawmb19age0.css","style"]
 :HL["/nobleserve-concept/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/nobleserve-concept/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/nobleserve-concept/ns/brand/nobleserve-logo-dark.svg","image"]
+:HL["/nobleserve-concept/ns/brand/nobleserve-logo.svg","image"]
 :HL["/nobleserve-concept/ns/photo/drawers.webp","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"title-post-closing","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"insights","h":64,"c":"$Q2"}]]
-0:{"b":"0qgIMZaoHCxuHvnrUe1O9","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"d0TscVML_S7m1QZfmPWT-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

@@ -1,10 +1,11 @@
 :HL["/nobleserve-concept/_next/static/chunks/29l2whpiz47we.css","style"]
 :HL["/nobleserve-concept/_next/static/chunks/025ufksvux0ij.css","style"]
-:HL["/nobleserve-concept/_next/static/chunks/2dvtsh_tqxgby.css","style"]
-:HL["/nobleserve-concept/_next/static/chunks/0gpck3p30ezkn.css","style"]
+:HL["/nobleserve-concept/_next/static/chunks/3ni4wd1434ev3.css","style"]
+:HL["/nobleserve-concept/_next/static/chunks/1hsawmb19age0.css","style"]
 :HL["/nobleserve-concept/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/nobleserve-concept/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/nobleserve-concept/ns/brand/nobleserve-logo-dark.svg","image"]
+:HL["/nobleserve-concept/ns/brand/nobleserve-logo.svg","image"]
 :HL["/nobleserve-concept/ns/photo/drawer.webp","image"]
 :HL["/nobleserve-concept/ns/photo/night-office.webp","image"]
 :HL["/nobleserve-concept/ns/brand/iso-27001.png","image"]
@@ -12,7 +13,6 @@
 :HL["/nobleserve-concept/ns/brand/hipaa-aligned.svg","image"]
 :HL["/nobleserve-concept/ns/brand/glba.svg","image"]
 :HL["/nobleserve-concept/ns/photo/pittsburgh-dusk.webp","image"]
-:HL["/nobleserve-concept/ns/photo/bengaluru-tower.webp","image"]
 :HL["/nobleserve-concept/ns/team/document-intake.webp","image"]
 :HL["/nobleserve-concept/ns/team/office-team.webp","image"]
 :HL["/nobleserve-concept/ns/photo/plat-contact.webp","image"]
@@ -20,4 +20,4 @@
 :HL["/nobleserve-concept/ns/photo/ar-call.webp","image"]
 :HL["/nobleserve-concept/ns/photo/examiner.webp","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"0qgIMZaoHCxuHvnrUe1O9","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"d0TscVML_S7m1QZfmPWT-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
